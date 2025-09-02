@@ -1,0 +1,6 @@
+Name,Vorname,PLZ,Straße,Ort,Amtsgericht,AG PLZ,AG Ort,Geschäftsnummer,Betreungsverfahren
+Müller,Hans,12345,Hauptstraße 1,Berlin,Amtsgericht Berlin,10115,Berlin,123/2024,Betreuung wegen Demenz
+Schmidt,Anna,54321,Musterstraße 5,Hamburg,Amtsgericht Hamburg,20095,Hamburg,456/2024,Betreuung wegen körperlicher Behinderung
+Weber,Peter,98765,Beispielweg 10,München,Amtsgericht München,80331,München,789/2024,Betreuung wegen geistiger Behinderung
+Fischer,Marie,11111,Testgasse 3,Köln,Amtsgericht Köln,50667,Köln,321/2024,Betreuung wegen psychischer Erkrankung
+Wagner,Thomas,22222,Demoallee 7,Frankfurt,Amtsgericht Frankfurt,60311,Frankfurt,654/2024,Betreuung wegen Suchterkrankung
